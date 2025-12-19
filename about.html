@@ -3,95 +3,126 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About Cafe</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Itim&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap"
+      rel="stylesheet"
+    />
+    <title>About Paw & Cup</title>
   </head>
   <body>
-    <!-- 2.1 เรื่องราวของบริษัท-->
-    <header>
-      <h1 style="font-size: 2em">About Paw & Cup☕</h1>
-      <hr />
-      <picture>
-        <source media="(min-width:650px)" srcset="images/front.png" />
-        <source media="(min-width:465px)" srcset="images/front.png" />
-        <img src="images/front.png" style="width: 30%" alt="Paw & Cup Logo" />
-      </picture>
-      <p style="font-size: 22px">🍵จุดเริ่มต้นของ Paw & Cup</p>
-      <p style="font-size: 18px">
-        - Paw & Cup เกิดจากความรักในกาแฟ เครื่องดื่มและแมวอย่างแท้จริง<br />
-        เราเชื่อว่าไม่มีอะไรจะดีไปกว่าการได้จิบกาแฟแก้วโปรดในขณะที่ได้ลูบหัวน้องแมวขี้อ้อนสักตัว<br />
-        - ร้านของเราก่อตั้งขึ้นเมื่อปี 2025<br />
-        โดยมีเป้าหมายที่จะสร้างสวรรค์แห่งความสงบให้กับผู้คนและเป็นบ้านที่อบอุ่นสำหรับน้องแมวที่ได้รับการดูแลเป็นอย่างดีทุกตัว
-      </p>
+    <!-- ================= HEADER ================= -->
+    <header id="header">
+      <div class="header-bg">
+        <div class="logo-circle"></div>
+        <h1 class="shop-name">Paw & Cup</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">หน้าแรก(Home)</a></li>
+          <li><a href="about.html">เกี่ยวกับ(About)</a></li>
+          <li><a href="services.html">บริการ(Service)</a></li>
+          <li><a href="contact.html">ติดต่อ(Contact)</a></li>
+        </ul>
+      </nav>
     </header>
-    <hr />
-    <!-- 2.2 ทีม (ใช้<figure> สําหรับแต่ละคน)-->
-    <main>
-      <article>
-        <h2 style="font-size: 1.5em">My Team</h2>
-        <p style="font-size: 18px">ชื่อ: คุณ Kira Lattefur</p>
-        <figure>
-          <img src="images/Kira.png" alt="Barista" style="width: 20%" />
-          <figcaption style="font-size: 18px">
-            หน้าที่ : Barista<br />
-            มีประสบการณ์ในการชงกาแฟกว่า 7 ปี
-            และเป็นหัวใจสำคัญในการคัดสรรเมล็ดกาแฟ
-          </figcaption>
-        </figure>
-        <p style="font-size: 18px">ชื่อ: คุณ Bella Flourbreeze</p>
-        <figure>
-          <img src="images/Bella.png" alt="Baker" style="width: 20%" />
-          <figcaption style="font-size: 18px">
-            หน้าที่ : Baker<br />
-            ผู้สร้างสรรค์เมนูขนมหวานโฮมเมดประจำร้าน
-            คัดเลือกวัตถุดิบคุณภาพเพื่อมอบความอร่อยที่เข้ากันได้อย่างลงตัวกับเครื่องดื่ม
-          </figcaption>
-        </figure>
-        <p style="font-size: 18px">ชื่อ: คุณ Noah Pawwatch</p>
-        <figure>
-          <img
-            src="images/Noah.png"
-            alt="Cat Welfare Officer"
-            style="width: 20%"
-          />
-          <figcaption style="font-size: 18px">
-            หน้าที่ : Cat Welfare Officer<br />
-            นักรักสัตว์ผู้เชี่ยวชาญ
-            คอยดูแลสุขภาพและความเป็นอยู่ที่ดีของน้องแมวทุกตัวอย่างใกล้ชิด
-          </figcaption>
-        </figure>
-        <p style="font-size: 18px">ชื่อ: Cat gang</p>
-        <figure>
-          <img src="images/Cat.png" alt="Cat" style="width: 20%" />
-          <figcaption style="font-size: 18px">
-            หน้าที่ : Entertainer<br />
-            แมวประจำร้านผู้เป็นมิตรและขี้อ้อนที่สุด
-            คอยต้อนรับแขกทุกคนด้วยเสียงร้องและความน่ารัก
-          </figcaption>
-        </figure>
-        <hr />
-        <!-- 2.3 Mission/Vision -->
-        <h3 style="font-size: 1.5em">Mission/Vision</h3>
-        <p style="font-size: 18px">
-          * พันธกิจ (Mission):
+    <!-- ================= MAIN ================= -->
+    <main class="container">
+      <!-- ===== ABOUT INFO ===== -->
+      <section class="about-section">
+        <div class="about-card">
+          <div class="about-image">
+            <img src="images/front.png" alt="Paw & Cup" />
+          </div>
+          <div class="about-content">
+            <div class="about-title">
+              <h2>About Paw & Cup ☕</h2>
+            </div>
+            <div class="about-text">
+              <p>
+                🍵 จุดเริ่มต้นของ Paw & Cup<br /><br />
+                Paw & Cup เกิดจากความรักในกาแฟ เครื่องดื่มและแมวอย่างแท้จริง
+                เราเชื่อว่าไม่มีอะไรจะดีไปกว่าการได้จิบกาแฟแก้วโปรด
+                พร้อมใช้เวลากับน้องแมวขี้อ้อน
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- ===== TEAM ===== -->
+    <section class="section-team">
+      <h2>My Team</h2>
+      <div class="team">
+        <div class="team-card">
+          <p>Kira Lattefur</p>
+          <figure>
+            <img src="images/Kira.png" alt="Barista" />
+            <figcaption>
+              หน้าที่ : Barista<br />
+              มีประสบการณ์ในการชงกาแฟกว่า 7 ปี
+              และเป็นหัวใจสำคัญในการคัดสรรเมล็ดกาแฟ
+            </figcaption>
+          </figure>
+        </div>
+        <div class="team-card">
+          <p>Bella Flourbreeze</p>
+          <figure>
+            <img src="images/Bella.png" alt="Baker" />
+            <figcaption>
+              หน้าที่ : Baker<br />
+              ผู้สร้างสรรค์เมนูขนมหวานโฮมเมดประจำร้าน
+              คัดเลือกวัตถุดิบคุณภาพเพื่อมอบความอร่อยที่เข้ากันได้อย่างลงตัวกับเครื่องดื่ม
+            </figcaption>
+          </figure>
+        </div>
+        <div class="team-card">
+          <p>Noah Pawwatch</p>
+          <figure>
+            <img src="images/Noah.png" alt="Cat Welfare Officer" />
+            <figcaption>
+              หน้าที่ : Cat Welfare Officer<br />
+              นักรักสัตว์ผู้เชี่ยวชาญ
+              คอยดูแลสุขภาพและความเป็นอยู่ที่ดีของน้องแมวทุกตัวอย่างใกล้ชิด
+            </figcaption>
+          </figure>
+        </div>
+        <div class="team-card">
+          <p>Cat Gang</p>
+          <figure>
+            <img src="images/Cat.png" alt="Cat" />
+            <figcaption>
+              หน้าที่ : Entertainer<br />
+              แมวประจำร้านผู้เป็นมิตรและขี้อ้อนที่สุด
+              คอยต้อนรับแขกทุกคนด้วยเสียงร้องและความน่ารัก
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <!-- ===== MISSION / VISION ===== -->
+    <section class="mission">
+      <h3>Mission / Vision</h3>
+      <div class="mission-card mission-box">
+        <p>
           มอบประสบการณ์คาเฟ่ที่ผสมผสานระหว่างคุณภาพของเครื่องดื่มชั้นเยี่ยมกับความสุขของการมีปฏิสัมพันธ์กับน้องแมวที่ได้รับการดูแลอย่างดีที่สุด
         </p>
-        <p style="font-size: 18px">
-          * วิสัยทัศน์ (Vision):
+      </div>
+      <div class="vision-card mission-box">
+        <p>
           เป็นคาเฟ่แมวอันดับหนึ่งที่สร้างมาตรฐานใหม่ในด้านสวัสดิภาพสัตว์และความเป็นเลิศด้านบริการ
         </p>
-        <!-- 2.4 Link กลับหน้าแรก -->
-        <nav>
-          <ul>
-            <a href="index.html">หน้าแรก (Home)</a>
-          </ul>
-        </nav>
-        <hr />
-      </article>
-    </main>
-    <!-- 2.5 Footer -->
-    <footer>
+      </div>
+    </section>
+    <!-- ================= FOOTER ================= -->
+    <footer id="footer">
       <p>&copy; 2025 Paw & Cup</p>
-      <hr />
     </footer>
+    <!-- Back to Top -->
+    <a href="#header" class="btn back-to-top">↑</a>
   </body>
 </html>

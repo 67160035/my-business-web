@@ -8,7 +8,8 @@
 
 ```
 my-business-web/
-│
+├── css/
+│   └── styles.css
 ├── images/
 │   ├── about1.png
 │   ├── about2.png
@@ -20,8 +21,20 @@ my-business-web/
 │   ├── CoffeeTea.png
 │   ├── contact1.png
 │   ├── contact2.png
+│   ├── css-about1.png
+│   ├── css-about2.png
+│   ├── css-about3.png
+│   ├── css-contact1.png
+│   ├── css-contact2.png
+│   ├── css-contact3.png
+│   ├── css-index1.png
+│   ├── css-index2.png
+│   ├── css-services1.png
+│   ├── css-services2.png
+│   ├── css-services3.png
 │   ├── front.png
 │   ├── Goods.png
+│   ├── header.png
 │   ├── index1.png
 │   ├── index2.png
 │   ├── index3.png
@@ -31,8 +44,7 @@ my-business-web/
 │   ├── Menu.png
 │   ├── Noah.png
 │   ├── service1.png
-│   ├── service2.png
-│
+│   └── service2.png
 ├── about.html
 ├── contact.html
 ├── index.html
@@ -64,6 +76,31 @@ my-business-web/
 
 ![Index](images/contact1.png)
 ![Index](images/contact2.png)
+
+## 🖼️ รูปหน้าจอ (Screenshots)(html/css)
+
+### หน้าแรก
+
+![Index](images/css-index1.png)
+![Index](images/css-index2.png)
+
+### เกี่ยวกับ
+
+![Index](images/css-about1.png)
+![Index](images/css-about2.png)
+![Index](images/css-about3.png)
+
+### บริการ
+
+![Index](images/css-services1.png)
+![Index](images/css-services2.png)
+![Index](images/css-services3.png)
+
+### ติดต่อ
+
+![Index](images/css-contact1.png)
+![Index](images/css-contact2.png)
+![Index](images/css-contact3.png)
 
 ## 🔗 ลิงก์เข้าสู่หน้าต่างๆ (Navigation Links)
 
